@@ -7,13 +7,15 @@
 - `com.canonical.dbusmenu`：`GetLayout`、`AboutToShow`、`Event`、`LayoutUpdated`、`ItemsPropertiesUpdated`、`icon-name`/`icon-data`、`children-display`、`toggle-type`/`toggle-state`、`disposition`、`shortcut`、`TextDirection`、`Status`、`IconThemePath`。
 - `IconAccessibleDesc` / `AttentionAccessibleDesc` 写入 accessible label。
 
-## 已验证的应用类型
+## 实际验证过的应用
 
 - Chromium/Electron：QQ、飞书、微信、钉钉、百度网盘、星火商店
-- Qt：Remmina、VLC、OBS、qBittorrent、Nextcloud、KeePassXC 等（按实际菜单行为测试）
+- Qt：Remmina、VLC、OBS
 - Ayatana/libayatana：Remmina
 - 输入法：Fcitx5
 - 系统：nm-applet、blueman
+
+动态子菜单/菜单图标可以用 qBittorrent、Nextcloud、KeePassXC、CopyQ 这类 Qt 应用继续做候选测试；它们的菜单项数量和懒加载行为因版本而异。
 
 Chromium/Electron 的 `IconThemePath` 和 `status_icon_0.png`、Qt 的动态子菜单、右键菜单、图标角标是重点验证项。
 
