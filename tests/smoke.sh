@@ -112,6 +112,12 @@ if ! grep -q "auto-click Submenu ->" "$TMP/host.log" 2>/dev/null; then
     exit 1
 fi
 
+if grep -qE "auto-click Submenu -> (\(nil\)|0x0|nil)" "$TMP/host.log" 2>/dev/null; then
+    echo "smoke: submenu button was not found" >&2
+    cat "$TMP/host.log" >&2 || true
+    exit 1
+fi
+
 echo "smoke: test host opened the fake item and submenu"
 SH
 
